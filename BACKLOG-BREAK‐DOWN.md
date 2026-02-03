@@ -41,9 +41,9 @@
 
 ---
 
-## Suggested Sprint Plan (Jan - May)
+## Suggested Sprint Plan (Feb - May)
 
-### Sprint 1-2 (Jan-Feb): Foundation
+### Sprint 1-2 (Feb): Foundation
 - S-001: Docker containerization
 - S-002: CI/CD pipeline
 - S-003: Choose and set up hosting
