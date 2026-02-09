@@ -25,6 +25,3 @@
 
   Builds optimized production images (Next.js standalone output, no hot-reload). Requires the Supabase/API env vars to be set in the shell or a 
   .env file at the root, since they're passed as build args.
-
-  ---
-  That covers the full workflow: env setup, dev, and prod.
